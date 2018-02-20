@@ -1,4 +1,3 @@
-# Ubuntu/Linux
 /usr/bin/mvn install:install-file -Dfile=/opt/leanft/sdk/Java/com.hp.lft.sdk-standalone.jar -DgroupId=com.hp.lft -DartifactId=sdk -Dversion=14.2.0 -Dpackaging=jar
 
 /usr/bin/mvn install:install-file -Dfile=/opt/leanft/sdk/Java/com.hp.lft.sdk-javadoc.jar -DgroupId=com.hp.lft -DartifactId=sdk -Dclassifier=javadoc -Dversion=14.2.0 -Dpackaging=jar
