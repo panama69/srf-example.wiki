@@ -1,4 +1,3 @@
-# Mac
 The following maven goals were used to add the 14.2.0 lft libraries to the local maven cache (.m2) for IntelliJ 2016.3.4 on a Apple Mac
 
 The lines below were executed using IntelliJ UI.
