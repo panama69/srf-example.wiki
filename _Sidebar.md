@@ -1,5 +1,5 @@
-Mac
+[Mac](srf-example/wiki/Mac-LFT-Jars-to-.m2)
 
-Linux
+[Linux](/srf-example/wiki/Linux-LFT-jars-to-.m2)
 
-Windows
+[Windows](/srf-example/wiki/Windows-LFT-jars-to-.m2)
